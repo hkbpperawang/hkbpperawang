@@ -11,7 +11,42 @@ Lihat riwayat pembaruan dan penambahan fitur pada aplikasi di bawah ini.
 
 <br/>
 
-## Versi 2.25.0+138 - ✨ (Terbaru)
+<details markdown="1">
+<summary><strong>Versi 2.25.2 - ✨ (Terbaru)</strong></summary>
+
+## Versi 2.25.2+140 - 2026-December-06
+
+### 🛠 Perbaikan / Patch
+- **Mode offline lebih ramah (`HKBP_PERAWANG-91`):** saat aplikasi dibuka tanpa internet dan belum ada data tersimpan, kini tampil pesan status yang ramah, bukan error.
+- **Data tim saat offline (`TeamProvider`):** daftar tim memakai data tersimpan tanpa memuat ulang ganda.
+- **Log kesalahan jaringan lebih akurat (`HKBP_PERAWANG-8V`):** diagnosa galat HTTP 4xx/5xx lebih jelas tanpa menyertakan data sensitif.
+- **Crash grafis di Android 10 (`HKBP_PERAWANG-8W`, `90`, `92`):** rilis berikutnya dibangun dengan engine **Flutter 3.50.2** untuk memantau perbaikan bawaan engine.
+
+### 🔒 Peningkatan dan Keamanan
+- **Pemberitahuan pembaruan di dalam aplikasi (`UpdateChecker`):** aplikasi kini memberi tahu bila ada versi baru, termasuk bagi pengguna yang memasang di luar Play Store (*sideload*), tanpa dua popup bertumpuk.
+- **Pembaruan wajib (*Force Update*):** bila versi terpasang sudah tidak didukung, dialog pembaruan tidak dapat ditutup sampai aplikasi diperbarui.
+- **Dialog pembaruan lebih andal:** tombol `Coba Lagi`, `Buka Situs` / `Buka Play Store`, `Salin Tautan`, dan `Periksa Ulang` bila tautan pembaruan gagal dibuka.
+- **Tautan pembaruan tervalidasi:** hanya tautan resmi Play Store dan `hkbpperawang.org` yang dapat dibuka dari dialog pembaruan.
+- **Urutan dialog saat aplikasi dibuka:** prompt pembaruan diprioritaskan dan tidak bertumpuk dengan dialog selamat datang.
+- **Penyensoran log:** token dan data sensitif tidak lagi ikut tercatat di log kesalahan.
+- **Higienitas build rilis:** berkas konfigurasi lokal tidak diakses pada build produksi.
+- **Dukungan `security.txt` (RFC 9116):** tersedia kontak resmi untuk pelaporan celah keamanan secara bertanggung jawab (*Responsible Disclosure*).
+- Seluruh temuan review kode pada PR #246 diselesaikan, dengan pengujian regresi baru (total `116/116` lulus).
+- **Proses sensitif dipindahkan ke server (Firebase Cloud Functions v2):** pengiriman notifikasi, pengelolaan media, dan pengambilan data nyanyian kini berjalan di sisi server, bukan di dalam aplikasi.
+- **Pengiriman notifikasi lebih andal (`FCMService`):** notifikasi tidak terkirim ganda, dan kiriman yang gagal permanen tidak diulang terus-menerus.
+- **Unggah foto profil lebih aman (`ImageKitService`):** berkas diperiksa benar-benar gambar (JPEG/PNG/WebP/GIF) sebelum disimpan.
+- **Kompresi otomatis foto profil:** foto berukuran besar otomatis diperkecil (maks `1024px`) saat diunggah dari `EditProfileScreen` dan `EditUserInfoScreen`.
+- **Foto profil lama tetap aman:** unggahan yang gagal tidak lagi mengosongkan foto profil yang sudah ada.
+- **Penghapusan media konsisten:** berkas yang dihapus ikut dibersihkan dari CDN di Web maupun Mobile.
+- **Kidung Nyanyian:** data lagu diambil melalui server dengan cache, sehingga lebih stabil saat banyak pengguna.
+- Seluruh temuan review kode pada PR #241 diselesaikan, dengan pengujian regresi baru.
+
+</details>
+
+<details markdown="1">
+<summary><strong>Versi 2.25.0</strong></summary>
+
+## Versi 2.25.0+138
 
 Gabungan perubahan dari versi `2.22.1+131` sampai `2.25.0+138`.
 
@@ -57,6 +92,8 @@ Gabungan perubahan dari versi `2.22.1+131` sampai `2.25.0+138`.
 - Preferensi `"Buka langsung Pembaca Bawaan jika sudah di-cache"` kini default aktif; kartu skor sintetis di dashboard dan pengaturan dihapus.
 - Kategori **`Pegawai Gereja`** dipindah dari `InfoHuriaScreen` ke bagian bawah `FungsionarisScreen`.
 - Regression tests baru di setiap versi; pembaruan aturan kerja di `AGENTS.md`.
+
+</details>
 
 <details markdown="1">
 <summary><strong>Versi 2.14.17</strong></summary>
