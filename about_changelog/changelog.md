@@ -12,7 +12,22 @@ Lihat riwayat pembaruan dan penambahan fitur pada aplikasi di bawah ini.
 <br/>
 
 <details markdown="1">
-<summary><strong>Versi 2.25.2 - ✨ (Terbaru)</strong></summary>
+<summary><strong>Versi 2.26.3 - ✨ (Terbaru)</strong></summary>
+
+### ✨ Yang Baru & Ditingkatkan
+- **Pembaca Warta & Dokumen PDF Lebih Lancar:** Membuka, menggulir, dan memperbesar Warta Jemaat serta Dokumen PDF kini terasa lebih halus, tidak membuat layar macet, dan tetap rapi saat layar diputar.
+- **Konten Gereja Tersinkronisasi Otomatis:** Postingan, Warta Acara, dan Dokumen yang terbit di situs web gereja kini muncul lebih cepat dan akurat di aplikasi.
+- **Lebih Stabil di Semua Perangkat Android:** Peningkatan pengelolaan memori membantu mencegah aplikasi keluar sendiri secara mendadak, khususnya di HP dengan kapasitas RAM terbatas.
+
+### 🛡️ Perbaikan & Keamanan
+- **Unduhan & Penyimpanan Lebih Aman:** Peningkatan keamanan saat mengunduh dokumen dan menyimpan gambar nyanyian ke perangkat.
+- **Pemuatan Halaman & Video Lebih Andal:** Mengurangi gangguan saat membuka tautan bacaan atau pratinjau video ketika koneksi internet kurang stabil.
+- **Pembaruan Sistem Aplikasi:** Pembaruan komponen Android terbaru agar aplikasi tetap kompatibel, ringan, dan responsif.
+
+</details>
+
+<details markdown="1">
+<summary><strong>Versi 2.25.2</strong></summary>
 
 ## Versi 2.25.2+140 - 2026-December-06
 
